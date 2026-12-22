@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Spatially-Resolved-Tumour-Microenvironment-Mapping"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"

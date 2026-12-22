@@ -1,5 +1,12 @@
 # Spatially-Resolved Tumour Microenvironment Mapping
 
+<!-- STANDARDS_BADGES_START -->
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping)
+[![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping)](https://api.reuse.software/info/github.com/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping/blob/main/kaggle_notebook.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Runtime-Slayers/Spatially-Resolved-Tumour-Microenvironment-Mapping/HEAD)
+<!-- STANDARDS_BADGES_END -->
+
 > **Project P29** | Runtime-Slayers Research Group | July 2026
 
 ## Contents
